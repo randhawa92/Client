@@ -1,0 +1,77 @@
+/* Centers the app on the page with a clean background */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  margin: 0;
+}
+
+/* Styles the main React container */
+#root {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Section headings */
+h2 {
+  color: #333333;
+  font-size: 18px;
+  margin-top: 10px;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #eeeeee;
+  padding-bottom: 6px;
+}
+
+h2:nth-of-type(2) {
+  margin-top: 28px;
+}
+
+/* Input fields */
+input {
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #007bff;
+}
+
+/* Buttons */
+button {
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Student list items */
+p {
+  background-color: #f8f9fa;
+  border-left: 4px solid #007bff;
+  padding: 10px 12px;
+  margin: 8px 0 0 0;
+  border-radius: 4px;
+  color: #333333;
+  font-size: 15px;
+}
